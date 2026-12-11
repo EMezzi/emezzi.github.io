@@ -8,4 +8,4 @@
 
 <br/>
 
-My personal portfolio <a href="https://emezzi.github.io/Emanuele-Portfolio/" target="_blank">emanuelemezzi.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
+My personal portfolio <a href="https://emezzi.github.io" target="_blank">emanuelemezzi.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
