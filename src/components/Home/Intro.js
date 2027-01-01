@@ -50,7 +50,7 @@ function Intro() {
           </span>
         </h2>
         <p className="headline">
-          How can we build trustworthy AI for threat&nbsp;intelligence?
+          How can we build trustworthy AI systems for threat&nbsp;intelligence?
         </p>
       </div>
       <div>
