@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b8bcd6bb.css",
+    "main.js": "/static/js/main.cbcb92e3.js",
+    "static/media/mezzi2026rune.webp": "/static/media/mezzi2026rune.0482d0dab2cd2ef73f08.webp",
+    "static/media/mezzi2026edma.webp": "/static/media/mezzi2026edma.d89a725fdeec9bfd49ed.webp",
+    "static/media/schneider2024designing.webp": "/static/media/schneider2024designing.1ba9b2ad92dc718ea526.webp",
+    "static/media/mezzi2025unreliable.webp": "/static/media/mezzi2025unreliable.25bdd7bbe02a109f66ac.webp",
+    "static/media/mezzi2025owns.webp": "/static/media/mezzi2025owns.dd4fa4ffa9f7701a0d90.webp",
+    "static/media/EM_CV.pdf": "/static/media/EM_CV.c7a60b72ce71b7de389f.pdf",
+    "static/media/huang2024veil.webp": "/static/media/huang2024veil.c1d4eb61c93973202d51.webp",
+    "static/media/mezzi2025risks.webp": "/static/media/mezzi2025risks.dcbfe8773d6f8edaf472.webp",
+    "static/media/mezzi2025value.webp": "/static/media/mezzi2025value.e61819cf579f79a7361c.webp",
+    "static/media/avatar.jpeg": "/static/media/avatar.87ebf23dff73d5d09379.jpeg",
+    "static/media/PostgreSQL.svg": "/static/media/PostgreSQL.7bc394e86ea1f692d59a3d484ad156af.svg",
+    "static/media/HuggingFace.svg": "/static/media/HuggingFace.72cfc86ea047ae8477f2f8ec0e488deb.svg",
+    "static/media/Gemini.svg": "/static/media/Gemini.5ad9dafe588d8d2cdb2e1ebac20b98b6.svg",
+    "static/media/WebStorm.svg": "/static/media/WebStorm.98f607dac8128c086bd44323bdaefd78.svg",
+    "static/media/PyCharm.svg": "/static/media/PyCharm.ddaf9287457a3f27f990919348cd3af8.svg",
+    "static/media/Python.svg": "/static/media/Python.849d0b2b5f1ec20f077dd267498bd536.svg",
+    "static/media/Bedrock.svg": "/static/media/Bedrock.c4ad0fa89a65af81f5b2310982886cf6.svg",
+    "static/media/VertexAI.svg": "/static/media/VertexAI.fed0d4b44517465ae92e9f18c97d6a9f.svg",
+    "static/media/GitHub.svg": "/static/media/GitHub.3c903c66b2c5334c8c0b80567c4ea422.svg",
+    "static/media/Claude.svg": "/static/media/Claude.12373de122f1efb901e6ae0ad96d9dbc.svg",
+    "static/media/OpenAI.svg": "/static/media/OpenAI.845bdddf912969013d1d64dd25472cc5.svg",
+    "static/media/Spark.svg": "/static/media/Spark.bfab595a73b6bdbfed358dfaedbaffb9.svg",
+    "index.html": "/index.html",
+    "static/media/R.svg": "/static/media/R.ef28391c252db1f58fa70d017a897835.svg",
+    "static/media/Neo4j.svg": "/static/media/Neo4j.9f0615717b1895a45ed113f1a668c571.svg",
+    "static/media/LangChain.svg": "/static/media/LangChain.6a0fc395ea98945f0c2fe497f0c54cf2.svg",
+    "static/media/Pandas.svg": "/static/media/Pandas.8f75ffe747f823efc5af786c76fdb7a2.svg",
+    "static/media/vLLM.svg": "/static/media/vLLM.d1bab800dba9a2fc993132ffb4b9f654.svg",
+    "main.b8bcd6bb.css.map": "/static/css/main.b8bcd6bb.css.map",
+    "main.cbcb92e3.js.map": "/static/js/main.cbcb92e3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b8bcd6bb.css",
+    "static/js/main.cbcb92e3.js"
+  ]
+}

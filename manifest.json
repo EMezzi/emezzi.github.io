@@ -1,0 +1,7 @@
+{
+  "name": "Emanuele Mezzi",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#ffffff"
+}
