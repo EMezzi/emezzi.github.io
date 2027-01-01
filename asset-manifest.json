@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.302cb2aa.css",
-    "main.js": "/static/js/main.3f14e0c1.js",
+    "main.js": "/static/js/main.34cc9e7a.js",
     "static/media/mezzi2026rune.webp": "/static/media/mezzi2026rune.0482d0dab2cd2ef73f08.webp",
     "static/media/mezzi2026edma.webp": "/static/media/mezzi2026edma.d89a725fdeec9bfd49ed.webp",
     "static/media/schneider2024designing.webp": "/static/media/schneider2024designing.1ba9b2ad92dc718ea526.webp",
@@ -31,10 +31,10 @@
     "static/media/Pandas.svg": "/static/media/Pandas.8f75ffe747f823efc5af786c76fdb7a2.svg",
     "static/media/vLLM.svg": "/static/media/vLLM.d1bab800dba9a2fc993132ffb4b9f654.svg",
     "main.302cb2aa.css.map": "/static/css/main.302cb2aa.css.map",
-    "main.3f14e0c1.js.map": "/static/js/main.3f14e0c1.js.map"
+    "main.34cc9e7a.js.map": "/static/js/main.34cc9e7a.js.map"
   },
   "entrypoints": [
     "static/css/main.302cb2aa.css",
-    "static/js/main.3f14e0c1.js"
+    "static/js/main.34cc9e7a.js"
   ]
 }
