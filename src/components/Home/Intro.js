@@ -17,7 +17,7 @@ const areas = [
   },
   {
     label: "Uncertainty Quantification",
-    text: "Measuring how confident an AI system should be in its answers, so that people know when to rely on them. I formalize how errors and uncertainty propagate across multi-step AI pipelines, and use uncertainty to guide the reasoning of LLMs.",
+    text: "AI models and systems make errors, and uncertainty quantification measures how likely they are and where they come from. I formalize how errors and uncertainty propagate across multi-step AI pipelines, and use uncertainty to guide the reasoning of LLMs.",
   },
 ].map((area) => ({
   ...area,
