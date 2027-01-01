@@ -9,14 +9,14 @@ const edma = publications.find((pub) => pub.id === "mezzi2026edma");
 // and the link.
 const presentations = [
   {
+    event: "ACM SIGSPATIAL 2026",
+    title: "SIGSPATIAL",
+    text: "Presented RUNE in Riverside, California: how explicit reasoning helps retrieve satellite and aerial images from complex text queries.",
+  },
+  {
     event: "Cybersecurity + Academia Day",
     title: "Women4Cyber",
     text: "Gave a lecture at Cybersecurity + Academia Day on how reliable LLMs are in cyber threat intelligence.",
-  },
-  {
-    event: "ICT.OPEN 2026",
-    title: "ICT.OPEN",
-    text: "Presented RUNE in the Application-Oriented AI track: how explicit reasoning helps retrieve satellite and aerial images from complex text queries.",
   },
   {
     event: "Amsterdam 2025 FIRST Technical Colloquium",
