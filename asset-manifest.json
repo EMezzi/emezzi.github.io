@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.b8bcd6bb.css",
-    "main.js": "/static/js/main.de78855b.js",
+    "main.css": "/static/css/main.7464c425.css",
+    "main.js": "/static/js/main.f3474818.js",
     "static/media/mezzi2026rune.webp": "/static/media/mezzi2026rune.0482d0dab2cd2ef73f08.webp",
     "static/media/mezzi2026edma.webp": "/static/media/mezzi2026edma.d89a725fdeec9bfd49ed.webp",
     "static/media/schneider2024designing.webp": "/static/media/schneider2024designing.1ba9b2ad92dc718ea526.webp",
@@ -30,11 +30,11 @@
     "static/media/LangChain.svg": "/static/media/LangChain.6a0fc395ea98945f0c2fe497f0c54cf2.svg",
     "static/media/Pandas.svg": "/static/media/Pandas.8f75ffe747f823efc5af786c76fdb7a2.svg",
     "static/media/vLLM.svg": "/static/media/vLLM.d1bab800dba9a2fc993132ffb4b9f654.svg",
-    "main.b8bcd6bb.css.map": "/static/css/main.b8bcd6bb.css.map",
-    "main.de78855b.js.map": "/static/js/main.de78855b.js.map"
+    "main.7464c425.css.map": "/static/css/main.7464c425.css.map",
+    "main.f3474818.js.map": "/static/js/main.f3474818.js.map"
   },
   "entrypoints": [
-    "static/css/main.b8bcd6bb.css",
-    "static/js/main.de78855b.js"
+    "static/css/main.7464c425.css",
+    "static/js/main.f3474818.js"
   ]
 }
