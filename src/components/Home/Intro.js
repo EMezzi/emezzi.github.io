@@ -45,12 +45,13 @@ function Intro() {
         <h2 className="headline">
           Hi, I am Emanuele.{" "}
           <span className="quiet">
-            I am a PhD researcher at Vrije Universiteit Amsterdam, working at
-            the intersection of neuro-symbolic AI, uncertainty quantification,
-            and threat intelligence, guided by one question:
+            I am a PhD researcher at Vrije Universiteit Amsterdam, guided by
+            one question:
           </span>
         </h2>
-        <p className="headline">Can we rely on what AI tells us?</p>
+        <p className="headline">
+          How can we build trustworthy AI for threat&nbsp;intelligence?
+        </p>
       </div>
       <div>
         <div className="chips" role="group" aria-label="Research areas">
