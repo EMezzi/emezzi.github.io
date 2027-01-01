@@ -39,8 +39,10 @@ function Intro() {
         </div>
         <div className="tile research-details" aria-live="polite">
           <div>
-            <Icon className="research-icon" aria-hidden="true" />
-            <h3 className="headline">{selected.label}</h3>
+            <h3 className="headline">
+              <Icon aria-hidden="true" />
+              {selected.label}
+            </h3>
             <p>{selected.text}</p>
           </div>
           <PaperList papers={getPapersByTopic(selected.label)} />

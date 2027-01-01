@@ -546,14 +546,15 @@ a:hover {
 }
 
 .research-details .headline {
+  display: flex;
+  gap: 12px;
+  align-items: center;
   margin-bottom: 12px;
   font-size: clamp(1.625rem, 3.1vw, 2.25rem);
 }
 
-.research-icon {
-  display: block;
-  margin-bottom: 20px;
-  font-size: 3rem;
+.research-details .headline svg {
+  flex-shrink: 0;
   color: var(--blue);
 }
 
