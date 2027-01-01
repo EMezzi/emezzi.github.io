@@ -5,21 +5,21 @@ import React, { useEffect, useRef, useState } from "react";
 const RADIUS = 116;
 const CIRCLES = [
   {
-    lines: ["Neuro-symbolic AI"],
+    lines: ["Threat Intelligence"],
     color: "#0071e3",
     apart: [300, 104],
     together: [300, 130],
     label: [0, -46],
   },
   {
-    lines: ["Uncertainty", "Quantification"],
+    lines: ["Neuro-symbolic", "AI"],
     color: "#30b0c7",
     apart: [120, 246],
     together: [232, 234],
     label: [-43, 32],
   },
   {
-    lines: ["Threat", "Intelligence"],
+    lines: ["Uncertainty", "Quantification"],
     color: "#5856d6",
     apart: [480, 246],
     together: [368, 234],
@@ -246,7 +246,7 @@ function HeroIllustration() {
         viewBox="0 -20 600 688"
         className="hero-image"
         role="img"
-        aria-label="A researcher brings together three circles: Neuro-symbolic AI, Uncertainty Quantification and Threat Intelligence. Their intersection is my research."
+        aria-label="A researcher brings together three circles: Threat Intelligence, Neuro-symbolic AI and Uncertainty Quantification. Their intersection is my research."
       >
         <defs>
           {circles.map((circle, i) => (

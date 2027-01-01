@@ -1,9 +1,28 @@
 import React, { useLayoutEffect, useRef, useState } from "react";
 import categories from "../About/graphData";
-import { getPapersByTopic } from "../Publications/publications";
-import { Band, PaperList } from "../Section";
+import { Band } from "../Section";
 
-const areas = categories.find((c) => c.id === "research").items;
+const research = categories.find((c) => c.id === "research").items;
+
+// What the three main areas are, and what I do in them. The icons come from
+// About/graphData.js, by `label`.
+const areas = [
+  {
+    label: "Threat Intelligence",
+    text: "Collecting and analyzing information about threats, so that organizations can prepare and respond. I benchmark how LLMs fail in cyber threat intelligence, and retrieve satellite and aerial images from complex text queries.",
+  },
+  {
+    label: "Neuro-symbolic AI",
+    text: "Neural networks learn from data, while symbolic reasoning follows explicit rules and logic. I combine the two, pairing foundation models with symbolic logic and mathematical methods, so that complex multimodal retrieval and reasoning are traceable and explainable.",
+  },
+  {
+    label: "Uncertainty Quantification",
+    text: "Measuring how confident an AI system should be in its answers, so that people know when to rely on them. I formalize how errors and uncertainty propagate across multi-step AI pipelines, and use uncertainty to guide the reasoning of LLMs.",
+  },
+].map((area) => ({
+  ...area,
+  icon: research.find((item) => item.label === area.label).icon,
+}));
 
 // Who I am, the question behind my research, and the areas that it covers.
 function Intro() {
@@ -72,14 +91,11 @@ function Intro() {
           className="tile research-details"
           aria-live="polite"
         >
-          <div>
-            <h3 className="headline">
-              <Icon aria-hidden="true" />
-              {selected.label}
-            </h3>
-            <p>{selected.text}</p>
-          </div>
-          <PaperList papers={getPapersByTopic(selected.label)} />
+          <h3 className="headline">
+            <Icon aria-hidden="true" />
+            {selected.label}
+          </h3>
+          <p>{selected.text}</p>
         </div>
       </div>
     </Band>
