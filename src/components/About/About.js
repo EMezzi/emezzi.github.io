@@ -22,15 +22,15 @@ function About() {
   return (
     <>
       <Band>
-        <div className="header">
+        <div className="header about-header">
           <h1 className="display">Get to know me</h1>
           <p className="subhead">
             Hi everyone! I am Emanuele from Italy, a PhD researcher at
             Vrije Universiteit Amsterdam.
           </p>
           <p>
-            Explore the graph to find my interests, the languages I speak, my
-            research areas and the tools I use.
+            Explore my research areas, the tools I use, the languages I speak
+            and my interests.
           </p>
         </div>
         <AboutGraph />

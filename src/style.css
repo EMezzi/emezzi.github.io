@@ -633,6 +633,11 @@ a:hover {
 }
 
 /* About */
+/* Wide enough for the introduction to fit on one line on computers */
+.about-header {
+  max-width: none;
+}
+
 .about-graph {
   padding: 20px 8px;
 }
@@ -725,9 +730,6 @@ a:hover {
   font-size: 19px;
   font-weight: 500;
   fill: var(--text);
-  stroke: var(--tile);
-  stroke-width: 7px;
-  paint-order: stroke;
 }
 
 .graph-details {
