@@ -12,7 +12,7 @@ function Home() {
         <div className="header">
           <h1 className="display">Building AI systems that people can trust</h1>
           <p className="subhead">
-            Neuro-symbolic AI. Large Language Models. Threat Intelligence.
+            Neuro-symbolic AI. Uncertainty Quantification. Threat Intelligence.
           </p>
           <Link to="/project" className="button">
             Read my publications
