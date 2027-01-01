@@ -9,7 +9,7 @@ const research = categories.find((c) => c.id === "research").items;
 const areas = [
   {
     label: "Threat Intelligence",
-    text: "Collecting and analyzing information about threats, so that organizations can prepare and respond. I benchmark how LLMs fail in cyber threat intelligence, and retrieve satellite and aerial images from complex text queries.",
+    text: "Collecting and analyzing information about threats, so that organizations can prepare and respond. I benchmark LLMs in cyber threat intelligence, measuring their accuracy, consistency and calibration.",
   },
   {
     label: "Neuro-symbolic AI",
