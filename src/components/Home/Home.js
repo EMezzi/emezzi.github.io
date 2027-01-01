@@ -12,8 +12,9 @@ function Home() {
         <div className="header">
           <h1 className="display">Building AI systems that people can trust</h1>
           <p className="subhead">
-            <span>Threat Intelligence.</span> <span>Neuro-symbolic AI.</span>{" "}
-            <span>Uncertainty Quantification.</span>
+            <span>Neuro-symbolic AI.</span>{" "}
+            <span>Uncertainty Quantification.</span>{" "}
+            <span>Threat Intelligence.</span>
           </p>
           <Link to="/project" className="button">
             Read my publications

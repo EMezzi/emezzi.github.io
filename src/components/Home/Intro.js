@@ -8,16 +8,16 @@ const research = categories.find((c) => c.id === "research").items;
 // About/graphData.js, by `label`.
 const areas = [
   {
-    label: "Threat Intelligence",
-    text: "Collecting and analyzing information about threats, so that organizations can prepare and respond. I benchmark LLMs in cyber threat intelligence, measuring their accuracy, consistency and calibration.",
-  },
-  {
     label: "Neuro-symbolic AI",
     text: "Neural networks learn from data, while symbolic reasoning follows explicit rules and logic. I combine the two, pairing foundation models with symbolic logic and mathematical methods, so that complex multimodal retrieval and reasoning are traceable and explainable.",
   },
   {
     label: "Uncertainty Quantification",
     text: "AI models and systems make errors, and uncertainty quantification measures how likely they are and where they come from. I formalize how errors and uncertainty propagate across multi-step AI pipelines, and use uncertainty to guide the reasoning of LLMs.",
+  },
+  {
+    label: "Threat Intelligence",
+    text: "Collecting and analyzing information about threats, so that organizations can prepare and respond. I benchmark LLMs in cyber threat intelligence, measuring their accuracy, consistency and calibration.",
   },
 ].map((area) => ({
   ...area,
