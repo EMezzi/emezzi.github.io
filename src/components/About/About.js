@@ -53,7 +53,7 @@ function About() {
 
       <Band gray>
         <SectionHeading
-          title="Awards and programs"
+          title="Awards"
           subtitle="Recognition I've received along the way."
           action={<MoreLink to="/resume">See my full CV</MoreLink>}
         />

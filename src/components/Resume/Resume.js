@@ -63,6 +63,20 @@ function Event({ date, title, place, text }) {
   );
 }
 
+// The skills or the interests
+function Topics({ items }) {
+  return (
+    <div className="grid three">
+      {items.map((item) => (
+        <article key={item.title} className="tile cv-card">
+          <h3 className="title">{item.title}</h3>
+          <p>{item.text}</p>
+        </article>
+      ))}
+    </div>
+  );
+}
+
 function Resume() {
   return (
     <>
@@ -114,29 +128,33 @@ function Resume() {
 
       <Band>
         <SectionHeading title="Technical skills" />
-        <div className="grid three">
-          {skills.map((item) => (
-            <article key={item.title} className="tile cv-card">
-              <h3 className="title">{item.title}</h3>
-              <p>{item.text}</p>
-            </article>
+        <Topics items={skills} />
+      </Band>
+
+      <Band gray>
+        <SectionHeading
+          title="Talks and lectures"
+          action={<MoreLink to="/talks">See all talks</MoreLink>}
+        />
+        <div className="grid two">
+          {lectures.map((item) => (
+            <Event key={item.title} {...item} />
+          ))}
+        </div>
+      </Band>
+
+      <Band>
+        <SectionHeading title="Awards" />
+        <div className="grid two">
+          {awards.map((item) => (
+            <Event key={item.title} {...item} />
           ))}
         </div>
       </Band>
 
       <Band gray>
-        <SectionHeading
-          title="Lectures and awards"
-          action={<MoreLink to="/talks">See all talks</MoreLink>}
-        />
-        <div className="grid three">
-          {[...lectures, ...awards].map((item) => (
-            <Event key={item.title} {...item} />
-          ))}
-        </div>
-        <p className="page-note">
-          <strong>Interests:</strong> {interests.join(", ")}
-        </p>
+        <SectionHeading title="Interests" />
+        <Topics items={interests} />
       </Band>
     </>
   );

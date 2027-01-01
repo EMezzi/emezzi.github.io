@@ -1,5 +1,6 @@
 // Content of the CV page. It has the same text as Assets/EM_CV.pdf, so change
-// both together.
+// both together. Only the summer school and the sentences about the interests
+// are not in the PDF.
 export const summary = {
   title: "Neurosymbolic AI, Uncertainty Quantification & Trustworthy AI",
   text: "AI Researcher and PhD candidate at Vrije Universiteit Amsterdam (VU) and TNO (Netherlands Organisation for Applied Scientific Research), specializing in neurosymbolic AI, uncertainty quantification, and trustworthy AI. Combines foundation models with symbolic reasoning to build reliable and auditable AI systems.",
@@ -164,6 +165,25 @@ export const awards = [
     place: "Society for Risk Analysis",
     text: "Awarded for research on LLM reliability in threat intelligence.",
   },
+  {
+    date: "Aug 2024",
+    title: "International Cyber Security Summer School",
+    place: "NATO NCI Agency, Europol and Leiden University",
+    text: "Selected among 60 international participants.",
+  },
 ];
 
-export const interests = ["Reading", "Traveling", "Cooking (Italian)"];
+export const interests = [
+  {
+    title: "Reading",
+    text: "Read so that artificial intelligence can never replace you.",
+  },
+  {
+    title: "Traveling",
+    text: "Travel so that you understand who you are.",
+  },
+  {
+    title: "Cooking (Italian)",
+    text: "Cook so that you can taste life.",
+  },
+];
