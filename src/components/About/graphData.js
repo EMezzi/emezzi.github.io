@@ -46,11 +46,13 @@ const categories = [
     items: [
       {
         label: "Neuro-symbolic AI",
+        oneLine: true,
         icon: FaBrain,
         text: "Pairing foundation models with explicit symbolic logic for complex multimodal retrieval and reasoning.",
       },
       {
         label: "Large Language Models",
+        oneLine: true,
         icon: FaComments,
         text: "Improving how LLMs reason, and evaluating how reliable they are, how they fail, and how their output can be attributed.",
       },

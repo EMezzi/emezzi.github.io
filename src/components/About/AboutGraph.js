@@ -140,9 +140,13 @@ function useGraphSize() {
   return size;
 }
 
-// Splits a label in two lines when it is long.
-function toLines(label) {
-  if (label.length <= 11 || !label.includes(" ")) return [label];
+// Splits a label in two lines when it is long. An item with `oneLine` stays on
+// one, unless it is too long for the space beside the group on phones.
+function toLines({ label, oneLine }, size) {
+  const fits = size === WIDE || label.length <= 20;
+  if (label.length <= 11 || !label.includes(" ") || (oneLine && fits)) {
+    return [label];
+  }
   const cut = label.lastIndexOf(" ");
   return [label.slice(0, cut), label.slice(cut + 1)];
 }
@@ -353,7 +357,7 @@ function AboutGraph() {
                       />
                     );
                   }
-                  const lines = toLines(item.label);
+                  const lines = toLines(item, size);
                   const labelY = node.labelAbove
                     ? -node.r - 13 - (lines.length - 1) * 21
                     : node.r + 25;
