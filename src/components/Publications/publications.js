@@ -31,7 +31,7 @@ const publications = [
   },
   {
     id: "mezzi2026rune",
-    topics: ["Neuro-symbolic AI", "Threat Intelligence"],
+    topics: ["Neuro-symbolic AI"],
     image: mezzi2026rune,
     imageAlt: "RUNE pipeline: first-order logic generation, entity extraction and neuro-symbolic inference on aerial images",
     imageCredit: "Fig. 1 from the paper",

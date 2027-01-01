@@ -9,7 +9,7 @@ const talks = [
     event: "ACM SIGSPATIAL 2026",
     host: "Riverside, California",
     text: "A lightning talk and poster on RUNE, which reasons explicitly over the objects in satellite and aerial images to answer complex text queries.",
-    topics: ["Neuro-symbolic AI", "Threat Intelligence"],
+    topics: ["Neuro-symbolic AI"],
     links: [
       {
         label: "Accepted papers",
@@ -38,7 +38,7 @@ const talks = [
     event: "ICT.OPEN 2026",
     host: "Application-Oriented AI: Bridging Research and Industry track",
     text: "How explicit reasoning helps retrieve satellite and aerial images from complex text queries.",
-    topics: ["Neuro-symbolic AI", "Threat Intelligence"],
+    topics: ["Neuro-symbolic AI"],
     links: [
       {
         label: "Program",

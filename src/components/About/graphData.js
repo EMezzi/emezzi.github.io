@@ -58,7 +58,7 @@ const categories = [
       {
         label: "Threat Intelligence",
         icon: FaShieldAlt,
-        text: "Benchmarking the failure modes of LLMs in cyber threat intelligence, and retrieving satellite and aerial images from complex text queries.",
+        text: "Collecting and analyzing information about threats, so that organizations can prepare and respond.",
       },
       {
         label: "Uncertainty Quantification",
