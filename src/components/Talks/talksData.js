@@ -3,6 +3,21 @@
 // links: [{ label: "Slides", url: "https://..." }]
 const talks = [
   {
+    title:
+      "Neurosymbolic Inference On Foundation Models For Remote Sensing Text-to-image Retrieval With Complex Queries",
+    date: "November 2026",
+    event: "ACM SIGSPATIAL 2026",
+    host: "Riverside, California",
+    text: "A lightning talk and poster on RUNE, which reasons explicitly over the objects in satellite and aerial images to answer complex text queries.",
+    topics: ["Neuro-symbolic AI", "Threat Intelligence"],
+    links: [
+      {
+        label: "Accepted papers",
+        url: "https://sigspatial2026.sigspatial.org/tsas-accepted/",
+      },
+    ],
+  },
+  {
     title: "How reliable are LLMs in Cyber Threat Intelligence?",
     date: "October 2026",
     event: "Cybersecurity + Academia Day",
