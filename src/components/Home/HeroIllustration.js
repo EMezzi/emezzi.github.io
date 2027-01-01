@@ -12,18 +12,18 @@ const CIRCLES = [
     label: [0, -46],
   },
   {
-    lines: ["Neuro-symbolic", "AI"],
+    lines: ["Neuro-symbolic AI"],
     color: "#30b0c7",
     apart: [120, 246],
-    together: [232, 234],
-    label: [-43, 32],
+    together: [222, 234],
+    label: [-34, 32],
   },
   {
     lines: ["Uncertainty", "Quantification"],
     color: "#5856d6",
     apart: [480, 246],
-    together: [368, 234],
-    label: [43, 32],
+    together: [378, 234],
+    label: [34, 32],
   },
 ];
 const CENTER = [300, 204];
