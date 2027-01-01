@@ -23,7 +23,7 @@ const talks = [
     event: "Cybersecurity + Academia Day",
     host: "Women4Cyber Netherlands and Security Delta (HSD)",
     text: "A lecture for professionals exploring cybersecurity research and careers.",
-    topics: ["Large Language Models", "Threat Intelligence"],
+    topics: ["LLMs", "Threat Intelligence"],
     links: [
       {
         label: "Article",
@@ -52,7 +52,7 @@ const talks = [
     event: "Aurora Winter School: Generative AI in Academia",
     host: "Vrije Universiteit Amsterdam",
     text: "A lecture for faculty and students from all disciplines.",
-    topics: ["Large Language Models"],
+    topics: ["LLMs"],
   },
   {
     title:
@@ -61,7 +61,7 @@ const talks = [
     event: "Society for Risk Analysis 2025 Annual Meeting",
     host: "Washington, DC",
     text: "Part of the symposium Analyzing Risks in the AI Era: Models from Cyber, Supply Chains, and Infrastructure.",
-    topics: ["Large Language Models", "Threat Intelligence"],
+    topics: ["LLMs", "Threat Intelligence"],
     links: [
       {
         label: "Program",
@@ -91,7 +91,7 @@ const talks = [
     event: "Amsterdam 2025 FIRST Technical Colloquium",
     host: "FIRST",
     text: "Why LLMs cannot yet be relied on for threat intelligence, tested on 350 threat intelligence reports.",
-    topics: ["Large Language Models", "Threat Intelligence"],
+    topics: ["LLMs", "Threat Intelligence"],
     links: [
       {
         label: "Program",

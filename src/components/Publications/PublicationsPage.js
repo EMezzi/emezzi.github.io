@@ -8,7 +8,9 @@ import publications from "./publications";
 function matches(pub, search) {
   const text = [pub.title, pub.venue, pub.summary, ...pub.authors, ...pub.topics]
     .join(" ")
-    .toLowerCase();
+    .toLowerCase()
+    // So that the full name finds these papers too
+    .replace("llms", "llms large language models");
   return search
     .toLowerCase()
     .split(/\s+/)

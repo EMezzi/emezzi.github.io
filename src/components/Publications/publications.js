@@ -14,7 +14,7 @@ import huang2024veil from "../../Assets/Publications/huang2024veil.webp";
 const publications = [
   {
     id: "mezzi2026edma",
-    topics: ["Neuro-symbolic AI", "Large Language Models", "Uncertainty Quantification"],
+    topics: ["Neuro-symbolic AI", "LLMs", "Uncertainty Quantification"],
     image: mezzi2026edma,
     imageAlt: "Comparison of chain-of-thought and EDMA answering the same question, with entropy measured at each step",
     imageCredit: "Fig. 1 from the paper (CC BY 4.0)",
@@ -52,7 +52,7 @@ const publications = [
   },
   {
     id: "mezzi2025unreliable",
-    topics: ["Large Language Models", "Threat Intelligence"],
+    topics: ["LLMs", "Threat Intelligence"],
     image: mezzi2025unreliable,
     imageAlt: "Evaluation of LLMs in five steps: zero-shot, few-shot, fine-tuning, confidence intervals and calibration",
     imageCredit: "Fig. 4 from the paper",
@@ -112,7 +112,7 @@ const publications = [
   },
   {
     id: "mezzi2025owns",
-    topics: ["Large Language Models", "AI & Law"],
+    topics: ["LLMs", "AI & Law"],
     image: mezzi2025owns,
     imageAlt: "How an artist's work is used to train an LLM and why attribution matters",
     imageCredit: "Fig. 1 from the paper",
